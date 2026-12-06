@@ -1,1 +1,2 @@
-# AI_class-repo
+# AI & LLM Training 
+
